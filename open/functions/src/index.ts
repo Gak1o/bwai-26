@@ -20,7 +20,7 @@ const RAG_CHUNKS_COLLECTION = 'rag_chunks';
 // Recommended: set via Firebase Functions env/Secrets.
 // For quick testing you can paste the key here.
 const GEMINI_API_KEY =
-  process.env.GEMINI_API_KEY ?? 'AIzaSyBy231dOVd88_Nz1tX3pvPkoRN4ixKfa9k';
+  process.env.GEMINI_API_KEY ?? 'gemini-api-key-here'; // <-- REPLACE THIS WITH YOUR GEMINI API KEY OR SET process.env.GEMINI_API_KEY
 // Embedding model candidates; override with `GEMINI_EMBED_MODEL` (comma-separated).
 // We also try Gemini API `v1` for embeddings because some models don't support `v1beta`.
 const EMBEDDING_MODELS = (process.env.GEMINI_EMBED_MODEL ?? 'gemini-embedding-001,gemini-embedding-2-preview')
